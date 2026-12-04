@@ -1,0 +1,14 @@
+**/node_modules
+frontend/src
+frontend/package*.json
+frontend/vite.config.js
+backend/.env
+backend/config.json
+backend/.key
+backend/*.bak
+*.zip
+ojet-dashboard-*/
+logs
+.git
+.claude
+Striim_Support_*.txt

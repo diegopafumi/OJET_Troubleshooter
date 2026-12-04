@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment — never commit credentials
+backend/.env
+.env
+backend/config.json
+backend/.key
+
+# Release artifacts
+*.zip
+
+# Private developer tools — never ship or commit
+/deploy-remote.sh
+/scripts/deploy.sh
+
+# Striim support bundles (contain real infra/hosts/users)
+Striim_Support_*.txt
+
+# Build output
+frontend/dist/
+
+# Runtime logs and PIDs
+logs/
+*.pid
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
+
+# Claude Code internal
+.claude/
+
+# Editor
+.vscode/
+.idea/
+
+# Generated XStream health check copies (served from scripts/)
+XStream_HC_*.sql

@@ -1,0 +1,31 @@
+{
+  "primaryDb": {
+    "host": "",
+    "port": "1521",
+    "sid": "",
+    "username": "",
+    "cdbMode": false,
+    "cdbSid": "CDB$ROOT",
+    "legacyMode": false,
+    "readOnlyUser": false
+  },
+  "downstreamDb": {
+    "host": "",
+    "port": "1521",
+    "sid": "",
+    "username": "",
+    "cdbMode": false,
+    "cdbSid": "CDB$ROOT",
+    "legacyMode": false
+  },
+  "striimConfig": {
+    "striimUrl": "",
+    "username": "",
+    "namespace": "",
+    "appName": "",
+    "sourceName": "",
+    "targetName": ""
+  },
+  "topology": "primary",
+  "pollInterval": 60
+}

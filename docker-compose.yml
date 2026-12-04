@@ -1,0 +1,26 @@
+# OJET Dashboard — docker compose.
+#   docker compose up -d --build
+#   open http://localhost:3002
+#
+# Settings: copy .env.docker.example to .env.docker and edit (optional).
+services:
+  ojet-dashboard:
+    build: .
+    image: ojet-dashboard:latest
+    container_name: ojet-dashboard
+    restart: unless-stopped
+    ports:
+      - "3002:3002"
+      # - "3443:3443"   # when SSL_MODE=https|both
+    env_file:
+      - path: .env.docker
+        required: false
+    volumes:
+      - ojet-data:/data                # saved connections (config.json) + encryption key (.key)
+      # Optional — Oracle Thick mode with YOUR Instant Client (set ORACLE_CLIENT_LIB_DIR below):
+      # - /opt/oracle/instantclient_21_13:/opt/oracle/instantclient:ro
+      # Optional — HTTPS certificates:
+      # - ./certs:/certs:ro
+
+volumes:
+  ojet-data:
